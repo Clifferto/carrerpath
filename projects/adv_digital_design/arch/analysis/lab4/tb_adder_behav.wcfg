@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_adder_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_adder" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="60.200 ns"></ZoomStartTime>
+      <ZoomEndTime time="290.970 ns"></ZoomEndTime>
+      <Cursor1Time time="1,000.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="307"></NameColumnWidth>
+      <ValueColumnWidth column_width="109"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="12" />
+   <wvobject type="array" fp_name="/tb_adder/i_sampleA">
+      <obj_property name="ElementShortName">i_sampleA[15:0]</obj_property>
+      <obj_property name="ObjectShortName">i_sampleA[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_adder/i_sampleB">
+      <obj_property name="ElementShortName">i_sampleB[15:0]</obj_property>
+      <obj_property name="ObjectShortName">i_sampleB[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_adder/i_carry">
+      <obj_property name="ElementShortName">i_carry</obj_property>
+      <obj_property name="ObjectShortName">i_carry</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_adder/clock">
+      <obj_property name="ElementShortName">clock</obj_property>
+      <obj_property name="ObjectShortName">clock</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_adder/o_sum_rca">
+      <obj_property name="ElementShortName">o_sum_rca[16:0]</obj_property>
+      <obj_property name="ObjectShortName">o_sum_rca[16:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_adder/o_sum_bcla">
+      <obj_property name="ElementShortName">o_sum_bcla[16:0]</obj_property>
+      <obj_property name="ObjectShortName">o_sum_bcla[16:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_adder/o_sum_hcsa">
+      <obj_property name="ElementShortName">o_sum_hcsa[16:0]</obj_property>
+      <obj_property name="ObjectShortName">o_sum_hcsa[16:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_adder/compare">
+      <obj_property name="ElementShortName">compare</obj_property>
+      <obj_property name="ObjectShortName">compare</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_adder/NB_BITS">
+      <obj_property name="ElementShortName">NB_BITS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NB_BITS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider28" type="divider">
+      <obj_property name="label">TOP</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_adder/o_sum">
+      <obj_property name="ElementShortName">o_sum[16:0]</obj_property>
+      <obj_property name="ObjectShortName">o_sum[16:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_adder/compare_top">
+      <obj_property name="ElementShortName">compare_top</obj_property>
+      <obj_property name="ObjectShortName">compare_top</obj_property>
+   </wvobject>
+</wave_config>
