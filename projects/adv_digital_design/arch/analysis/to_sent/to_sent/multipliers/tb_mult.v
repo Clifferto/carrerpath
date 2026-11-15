@@ -8,6 +8,9 @@ module tb_mult();
    wire [10:0] o_booth;
    wire        compare;
 
+   wire [10:0] o_mult_top;
+   wire        compare_top;
+
    // Inicializacion
    initial begin
       i_sampleA = 1;
@@ -28,6 +31,7 @@ module tb_mult();
 
    // Comparador de resultados
    assign compare = (o_mult==o_booth) ? 0 : 1;
+   assign compare_top = o_mult!=o_mult_top;
 
    // Instancia de Multiplicadores
    mult
@@ -45,5 +49,14 @@ module tb_mult();
         .o_product      (o_booth),
         .clock          (clock)
         );
+
+    top_mults
+    top_mults_inst
+    (
+        .o_mult     ( o_mult_top  ),
+        .i_sampleA  ( i_sampleA   ),
+        .i_sampleB  ( i_sampleB   ),
+        .clock      ( clock       )
+    );
 
 endmodule

@@ -1,0 +1,1027 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sat Nov 14 21:55:45 2026
+# Process ID         : 185804
+# Current directory  : /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/lab4/lab4.runs/impl_MULT_BOOTH
+# Command line       : vivado -log top_mults.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_mults.tcl -notrace
+# Log file           : /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/lab4/lab4.runs/impl_MULT_BOOTH/top_mults.vdi
+# Journal file       : /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/lab4/lab4.runs/impl_MULT_BOOTH/vivado.jou
+# Running On         : fedora
+# Platform           : Fedora
+# Operating System   : Fedora release 44 (Forty Four)
+# Processor Detail   : Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz
+# CPU Frequency      : 2800.077 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 8195 MB
+# Swap memory        : 20543 MB
+# Total Virtual      : 28739 MB
+# Available Virtual  : 20288 MB
+#-----------------------------------------------------------
+source top_mults.tcl -notrace
+create_project: Time (s): cpu = 00:00:22 ; elapsed = 00:00:06 . Memory (MB): peak = 1792.500 ; gain = 94.051 ; free physical = 1216 ; free virtual = 19032
+Command: link_design -top top_mults -part xc7a35ticsg324-1L
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1964.430 ; gain = 0.000 ; free physical = 1050 ; free virtual = 18866
+INFO: [Netlist 29-17] Analyzing 3 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc]
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[15]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:4]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:4]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[14]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:5]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:5]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[13]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:6]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:6]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[12]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:7]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:7]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[11]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:8]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:8]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[10]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:9]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:9]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[9]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:10]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:10]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[8]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:11]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:11]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[7]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:12]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:12]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[6]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:13]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:13]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[15]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:20]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:20]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[14]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:21]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:21]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[13]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:22]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:22]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[12]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:23]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:23]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[11]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:24]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:24]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[10]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:25]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:25]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[9]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:26]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:26]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[8]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:27]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:27]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[7]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:28]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:28]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[6]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:29]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:29]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[16]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:36]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:36]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[15]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:37]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:37]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[14]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:38]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:38]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[13]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:39]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:39]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[12]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:40]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:40]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[11]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:41]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:41]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[10]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:42]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:42]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[9]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:43]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:43]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[8]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:44]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:44]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[7]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:45]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:45]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[6]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:46]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:46]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[5]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:47]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:47]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[4]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:48]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:48]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[3]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:49]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:49]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[2]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:50]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:50]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[1]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:51]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:51]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[0]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:52]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:52]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[15]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:53]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:53]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[14]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:54]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:54]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[13]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:55]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:55]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[12]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:56]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:56]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[11]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:57]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:57]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[10]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:58]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:58]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[9]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:59]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:59]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[8]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:60]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:60]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[7]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:61]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:61]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleA[6]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:62]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:62]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[15]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:69]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:69]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[14]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:70]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:70]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[13]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:71]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:71]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[12]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:72]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:72]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[11]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:73]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:73]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[10]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:74]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:74]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[9]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:75]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:75]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[8]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:76]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:76]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[7]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:77]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:77]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sampleB[6]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:78]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:78]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[16]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:85]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:85]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[15]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:86]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:86]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[14]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:87]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:87]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[13]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:88]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:88]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[12]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:89]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:89]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[11]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:90]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:90]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[10]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:91]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:91]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[9]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:92]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:92]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[8]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:93]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:93]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[7]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:94]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:94]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[6]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:95]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:95]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[5]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:96]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:96]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[4]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:97]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:97]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[3]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:98]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:98]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[2]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:99]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:99]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[1]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:100]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:100]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sum[0]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:101]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:101]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_carry'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:102]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:102]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_carry'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:103]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc:103]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/adders/adderConstraint.xdc]
+Parsing XDC File [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc]
+WARNING: [Vivado 12-584] No ports matched 'i_sample[15]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:4]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:4]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[14]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:5]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:5]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[13]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:6]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:6]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[12]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:7]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:7]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[11]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:8]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:8]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[10]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:9]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:9]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[9]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:10]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:10]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[8]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:11]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:11]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[7]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:12]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:12]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[6]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:13]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:13]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[5]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:14]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:14]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[4]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:15]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:15]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[3]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:16]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:16]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[2]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:17]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:17]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[1]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:18]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:18]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'i_sample[0]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:19]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:19]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sample[31]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:20]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:20]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sample[30]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:21]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:21]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sample[29]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:22]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:22]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sample[28]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:23]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:23]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sample[27]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:24]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:24]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sample[26]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:25]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:25]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sample[25]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:26]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:26]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'o_sample[24]'. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:27]
+INFO: [Common 17-14] Message 'Vivado 12-584' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:27]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:27]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+INFO: [Common 17-14] Message 'Common 17-55' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc:27]
+Finished Parsing XDC File [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/firs/firConstraint.xdc]
+Parsing XDC File [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/multipliers/multConstraint.xdc]
+Finished Parsing XDC File [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/to_sent/to_sent/multipliers/multConstraint.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2123.020 ; gain = 0.000 ; free physical = 909 ; free virtual = 18726
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+9 Infos, 100 Warnings, 100 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35ti'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:00.58 ; elapsed = 00:00:00.55 . Memory (MB): peak = 2141.832 ; gain = 12.840 ; free physical = 893 ; free virtual = 18710
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 1fe7dc94f
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2632.660 ; gain = 490.828 ; free physical = 457 ; free virtual = 18275
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 1fe7dc94f
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 154 ; free virtual = 17930
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 1fe7dc94f
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 164 ; free virtual = 17936
+Phase 1 Initialization | Checksum: 1fe7dc94f
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 166 ; free virtual = 17936
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: 1fe7dc94f
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 166 ; free virtual = 17937
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: 1fe7dc94f
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 166 ; free virtual = 17937
+
+Phase 2.3 Timing Data Collection
+Phase 2.3 Timing Data Collection | Checksum: 1fe7dc94f
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 166 ; free virtual = 17937
+Phase 2 Timer Update And Timing Data Collection | Checksum: 1fe7dc94f
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 166 ; free virtual = 17937
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 1fe7dc94f
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 166 ; free virtual = 17937
+Retarget | Checksum: 1fe7dc94f
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 0 cells
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: 1fe7dc94f
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 166 ; free virtual = 17937
+Constant propagation | Checksum: 1fe7dc94f
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 166 ; free virtual = 17937
+Phase 5 Sweep | Checksum: 11eb4a39f
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3017.410 ; gain = 0.000 ; free physical = 166 ; free virtual = 17937
+Sweep | Checksum: 11eb4a39f
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 11eb4a39f
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3049.426 ; gain = 32.016 ; free physical = 166 ; free virtual = 17937
+BUFG optimization | Checksum: 11eb4a39f
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 11eb4a39f
+
+Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3049.426 ; gain = 32.016 ; free physical = 166 ; free virtual = 17937
+Shift Register Optimization | Checksum: 11eb4a39f
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 11eb4a39f
+
+Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.06 . Memory (MB): peak = 3049.426 ; gain = 32.016 ; free physical = 166 ; free virtual = 17937
+Post Processing Netlist | Checksum: 11eb4a39f
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 198cba6f5
+
+Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3049.426 ; gain = 32.016 ; free physical = 166 ; free virtual = 17937
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 166 ; free virtual = 17937
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 198cba6f5
+
+Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3049.426 ; gain = 32.016 ; free physical = 166 ; free virtual = 17937
+Phase 9 Finalization | Checksum: 198cba6f5
+
+Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3049.426 ; gain = 32.016 ; free physical = 166 ; free virtual = 17937
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |               0  |                                              0  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 198cba6f5
+
+Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3049.426 ; gain = 32.016 ; free physical = 166 ; free virtual = 17937
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+Ending Power Optimization Task | Checksum: 198cba6f5
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 158 ; free virtual = 17936
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 198cba6f5
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 158 ; free virtual = 17936
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 158 ; free virtual = 17936
+INFO: [Common 17-83] Releasing license: Implementation
+29 Infos, 100 Warnings, 100 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 3049.426 ; gain = 920.434 ; free physical = 158 ; free virtual = 17936
+INFO: [Vivado 12-24828] Executing command : report_drc -file top_mults_drc_opted.rpt -pb top_mults_drc_opted.pb -rpx top_mults_drc_opted.rpx
+Command: report_drc -file top_mults_drc_opted.rpt -pb top_mults_drc_opted.pb -rpx top_mults_drc_opted.rpx
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/clifferto/tools/2025.2/data/ip'.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/lab4/lab4.runs/impl_MULT_BOOTH/top_mults_drc_opted.rpt.
+report_drc completed successfully
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 148 ; free virtual = 17927
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 148 ; free virtual = 17927
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 148 ; free virtual = 17927
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 148 ; free virtual = 17927
+Wrote PlaceStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 148 ; free virtual = 17927
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 148 ; free virtual = 17927
+Wrote Device Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 148 ; free virtual = 17927
+Write Physdb Complete: Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 148 ; free virtual = 17927
+INFO: [Common 17-1381] The checkpoint '/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/lab4/lab4.runs/impl_MULT_BOOTH/top_mults_opt.dcp' has been generated.
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35ti'
+INFO: [Common 17-83] Releasing license: Implementation
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 4 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 136 ; free virtual = 17915
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 102e6a95b
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 136 ; free virtual = 17915
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 136 ; free virtual = 17915
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+WARNING: [Place 30-87] Partially locked IO Bus is found. Following components of the IO Bus o_mult are not locked:  'o_mult[11]' 
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: ed069c7f
+
+Time (s): cpu = 00:00:00.53 ; elapsed = 00:00:00.29 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 135 ; free virtual = 17915
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 1dcc41b2a
+
+Time (s): cpu = 00:00:00.73 ; elapsed = 00:00:00.37 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 135 ; free virtual = 17915
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 1dcc41b2a
+
+Time (s): cpu = 00:00:00.74 ; elapsed = 00:00:00.38 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 135 ; free virtual = 17915
+Phase 1 Placer Initialization | Checksum: 1dcc41b2a
+
+Time (s): cpu = 00:00:00.75 ; elapsed = 00:00:00.39 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 135 ; free virtual = 17916
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: 16ef9c667
+
+Time (s): cpu = 00:00:00.83 ; elapsed = 00:00:00.42 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 134 ; free virtual = 17916
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 14f267356
+
+Time (s): cpu = 00:00:00.9 ; elapsed = 00:00:00.44 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 134 ; free virtual = 17916
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 14f267356
+
+Time (s): cpu = 00:00:00.9 ; elapsed = 00:00:00.45 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 134 ; free virtual = 17916
+
+Phase 2.4 Global Place Phase1
+Phase 2.4 Global Place Phase1 | Checksum: 1bd60bbc3
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.64 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 140 ; free virtual = 17922
+
+Phase 2.5 Global Place Phase2
+
+Phase 2.5.1 UpdateTiming Before Physical Synthesis
+Phase 2.5.1 UpdateTiming Before Physical Synthesis | Checksum: 194947690
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.68 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 140 ; free virtual = 17922
+
+Phase 2.5.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 0 LUTNM shape to break, 2 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 0, two critical 0, total 0, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 1 net or LUT. Breaked 0 LUT, combined 1 existing LUT and moved 0 existing LUT
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-670] No setup violation found.  DSP Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  Shift Register to Pipeline Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  Shift Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  BRAM Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  URAM Register Optimization was not performed.
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 137 ; free virtual = 17921
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |            0  |              1  |                     1  |           0  |           1  |  00:00:00  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |            0  |              1  |                     1  |           0  |           4  |  00:00:00  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.5.2 Physical Synthesis In Placer | Checksum: 1f78eac57
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 137 ; free virtual = 17920
+Phase 2.5 Global Place Phase2 | Checksum: 1c1b6ca37
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 137 ; free virtual = 17920
+Phase 2 Global Placement | Checksum: 1c1b6ca37
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 137 ; free virtual = 17920
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 1915c19ae
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 137 ; free virtual = 17920
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 24c7c2318
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 136 ; free virtual = 17920
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 26cda75bc
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 136 ; free virtual = 17920
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 201a60795
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3049.426 ; gain = 0.000 ; free physical = 136 ; free virtual = 17920
+
+Phase 3.5 Small Shape Detail Placement
+Phase 3.5 Small Shape Detail Placement | Checksum: 1bbbd6c68
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 136 ; free virtual = 17919
+
+Phase 3.6 Re-assign LUT pins
+Phase 3.6 Re-assign LUT pins | Checksum: 1cd063873
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 136 ; free virtual = 17919
+
+Phase 3.7 Pipeline Register Optimization
+Phase 3.7 Pipeline Register Optimization | Checksum: 237d1e69a
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 136 ; free virtual = 17919
+Phase 3 Detail Placement | Checksum: 237d1e69a
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 136 ; free virtual = 17919
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 1740c9569
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 4 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=5.521 | TNS=0.000 |
+Phase 1 Physical Synthesis Initialization | Checksum: 118007444
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 135 ; free virtual = 17919
+INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: 1d42f9d88
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 135 ; free virtual = 17919
+Phase 4.1.1.1 BUFG Insertion | Checksum: 1740c9569
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 135 ; free virtual = 17919
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=5.521. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 14d85d2c9
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 135 ; free virtual = 17919
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 135 ; free virtual = 17919
+Phase 4.1 Post Commit Optimization | Checksum: 14d85d2c9
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 135 ; free virtual = 17919
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 14d85d2c9
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 135 ; free virtual = 17919
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                1x1|                1x1|
+|___________|___________________|___________________|
+|      South|                1x1|                1x1|
+|___________|___________________|___________________|
+|       East|                1x1|                1x1|
+|___________|___________________|___________________|
+|       West|                1x1|                1x1|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 14d85d2c9
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 135 ; free virtual = 17919
+Phase 4.3 Placer Reporting | Checksum: 14d85d2c9
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 135 ; free virtual = 17919
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 135 ; free virtual = 17919
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 135 ; free virtual = 17919
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 1dd52f7e8
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:01 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 135 ; free virtual = 17919
+Ending Placer Task | Checksum: 1ce17c50d
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3050.430 ; gain = 1.004 ; free physical = 135 ; free virtual = 17919
+66 Infos, 101 Warnings, 100 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+INFO: [Vivado 12-24838] Running report commands "report_control_sets, report_io, report_utilization" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_mults_utilization_placed.rpt -pb top_mults_utilization_placed.pb
+INFO: [Vivado 12-24828] Executing command : report_control_sets -verbose -file top_mults_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.12 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 130 ; free virtual = 17905
+INFO: [Vivado 12-24828] Executing command : report_io -file top_mults_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00.22 ; elapsed = 00:00:00.33 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 128 ; free virtual = 17903
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 128 ; free virtual = 17903
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 128 ; free virtual = 17903
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 128 ; free virtual = 17903
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 128 ; free virtual = 17903
+Wrote PlaceStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 127 ; free virtual = 17903
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 127 ; free virtual = 17903
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 127 ; free virtual = 17903
+Write Physdb Complete: Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 127 ; free virtual = 17903
+INFO: [Common 17-1381] The checkpoint '/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/lab4/lab4.runs/impl_MULT_BOOTH/top_mults_placed.dcp' has been generated.
+Command: phys_opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35ti'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 123 ; free virtual = 17901
+INFO: [Vivado_Tcl 4-2279] Estimated Timing Summary | WNS= 5.521 | TNS= 0.000 | 
+INFO: [Vivado_Tcl 4-383] Design worst setup slack (WNS) is greater than or equal to 0.000 ns. All physical synthesis setup optimizations will be skipped.
+INFO: [Vivado_Tcl 4-232] No setup violation found. The netlist was not modified.
+INFO: [Common 17-83] Releasing license: Implementation
+77 Infos, 101 Warnings, 100 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 123 ; free virtual = 17901
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 123 ; free virtual = 17901
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 123 ; free virtual = 17901
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 123 ; free virtual = 17901
+Wrote PlaceStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 123 ; free virtual = 17901
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 123 ; free virtual = 17901
+Wrote Device Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 123 ; free virtual = 17902
+Write Physdb Complete: Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 123 ; free virtual = 17902
+INFO: [Common 17-1381] The checkpoint '/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/lab4/lab4.runs/impl_MULT_BOOTH/top_mults_physopt.dcp' has been generated.
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35ti'
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 4 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: 516fc268 ConstDB: 0 ShapeSum: dc26a64e RouteDB: a0815c57
+Post Restoration Checksum: NetGraph: b1cfee36 | NumContArr: f270f08 | Constraints: c2a8fa9d | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 24648f278
+
+Time (s): cpu = 00:00:24 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 139 ; free virtual = 17917
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 24648f278
+
+Time (s): cpu = 00:00:24 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 139 ; free virtual = 17919
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 24648f278
+
+Time (s): cpu = 00:00:24 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 139 ; free virtual = 17919
+ Number of Nodes with overlaps = 0
+
+Phase 2.3 Update Timing
+Phase 2.3 Update Timing | Checksum: 1ac101249
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 139 ; free virtual = 17919
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=5.532  | TNS=0.000  | WHS=-0.014 | THS=-0.027 |
+
+
+Phase 2.4 Soft Constraint Pins - Fast Budgeting
+Phase 2.4 Soft Constraint Pins - Fast Budgeting | Checksum: 1e0ceb4c5
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 144 ; free virtual = 17924
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 67
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 67
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 1e0ceb4c5
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 1e0ceb4c5
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 2b353c929
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+Phase 4 Initial Routing | Checksum: 2b353c929
+
+Time (s): cpu = 00:00:25 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 5
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=4.786  | TNS=0.000  | WHS=N/A    | THS=N/A    |
+
+Phase 5.1 Global Iteration 0 | Checksum: 319fa751e
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+Phase 5 Rip-up And Reroute | Checksum: 319fa751e
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+Phase 6.1 Delay CleanUp | Checksum: 319fa751e
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 319fa751e
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+Phase 6 Delay and Skew Optimization | Checksum: 319fa751e
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=4.879  | TNS=0.000  | WHS=0.293  | THS=0.000  |
+
+Phase 7.1 Hold Fix Iter | Checksum: 38f130ba9
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+Phase 7 Post Hold Fix | Checksum: 38f130ba9
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 8 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0.0159451 %
+  Global Horizontal Routing Utilization  = 0.0163977 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 8 Route finalize | Checksum: 38f130ba9
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 9 Verifying routed nets
+
+ Verification completed successfully
+Phase 9 Verifying routed nets | Checksum: 38f130ba9
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 10 Depositing Routes
+Phase 10 Depositing Routes | Checksum: 330eea1cd
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 11 Post Process Routing
+Phase 11 Post Process Routing | Checksum: 330eea1cd
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Phase 12 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=4.879  | TNS=0.000  | WHS=0.293  | THS=0.000  |
+
+INFO: [Route 35-327] The final timing numbers are based on the router estimated timing analysis. For a complete and accurate timing signoff, please run report_timing_summary.
+Phase 12 Post Router Timing | Checksum: 330eea1cd
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+Total Elapsed time in route_design: 22.21 secs
+
+Phase 13 Post-Route Event Processing
+Phase 13 Post-Route Event Processing | Checksum: 1a7439bb0
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 1a7439bb0
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.430 ; gain = 0.000 ; free physical = 143 ; free virtual = 17923
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Implementation
+88 Infos, 101 Warnings, 100 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 3050.770 ; gain = 0.340 ; free physical = 143 ; free virtual = 17923
+INFO: [Vivado 12-24828] Executing command : report_drc -file top_mults_drc_routed.rpt -pb top_mults_drc_routed.pb -rpx top_mults_drc_routed.rpx
+Command: report_drc -file top_mults_drc_routed.rpt -pb top_mults_drc_routed.pb -rpx top_mults_drc_routed.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/lab4/lab4.runs/impl_MULT_BOOTH/top_mults_drc_routed.rpt.
+report_drc completed successfully
+INFO: [Vivado 12-24828] Executing command : report_methodology -file top_mults_methodology_drc_routed.rpt -pb top_mults_methodology_drc_routed.pb -rpx top_mults_methodology_drc_routed.rpx
+Command: report_methodology -file top_mults_methodology_drc_routed.rpt -pb top_mults_methodology_drc_routed.pb -rpx top_mults_methodology_drc_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 8 threads
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/lab4/lab4.runs/impl_MULT_BOOTH/top_mults_methodology_drc_routed.rpt.
+report_methodology completed successfully
+INFO: [Vivado 12-24828] Executing command : report_timing_summary -max_paths 10 -routable_nets -report_unconstrained -file top_mults_timing_summary_routed.rpt -pb top_mults_timing_summary_routed.pb -rpx top_mults_timing_summary_routed.rpx -warn_on_violation 
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 4 CPUs
+INFO: [Vivado 12-24838] Running report commands "report_bus_skew, report_incremental_reuse, report_route_status" in parallel.
+Running report generation with 2 threads.
+INFO: [Vivado 12-24828] Executing command : report_incremental_reuse -file top_mults_incremental_reuse_routed.rpt
+INFO: [Vivado_Tcl 4-1062] Incremental flow is disabled. No incremental reuse Info to report.
+INFO: [Vivado 12-24828] Executing command : report_route_status -file top_mults_route_status.rpt -pb top_mults_route_status.pb
+INFO: [Vivado 12-24828] Executing command : report_bus_skew -warn_on_violation -file top_mults_bus_skew_routed.rpt -pb top_mults_bus_skew_routed.pb -rpx top_mults_bus_skew_routed.rpx
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 4 CPUs
+INFO: [Vivado 12-24828] Executing command : report_power -file top_mults_power_routed.rpt -pb top_mults_power_summary_routed.pb -rpx top_mults_power_routed.rpx
+Command: report_power -file top_mults_power_routed.rpt -pb top_mults_power_summary_routed.pb -rpx top_mults_power_routed.rpx
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+108 Infos, 101 Warnings, 100 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+INFO: [Vivado 12-24828] Executing command : report_clock_utilization -file top_mults_clock_utilization_routed.rpt
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.637 ; gain = 0.000 ; free physical = 131 ; free virtual = 17912
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.637 ; gain = 0.000 ; free physical = 131 ; free virtual = 17912
+Writing XDEF routing.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.637 ; gain = 0.000 ; free physical = 131 ; free virtual = 17912
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3058.637 ; gain = 0.000 ; free physical = 131 ; free virtual = 17912
+Wrote PlaceStorage: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.637 ; gain = 0.000 ; free physical = 131 ; free virtual = 17912
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3058.637 ; gain = 0.000 ; free physical = 131 ; free virtual = 17912
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3058.637 ; gain = 0.000 ; free physical = 131 ; free virtual = 17912
+Write Physdb Complete: Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3058.637 ; gain = 0.000 ; free physical = 131 ; free virtual = 17912
+INFO: [Common 17-1381] The checkpoint '/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/analysis/lab4/lab4.runs/impl_MULT_BOOTH/top_mults_routed.dcp' has been generated.
+INFO: [Common 17-206] Exiting Vivado at Sat Nov 14 21:56:42 2026...
