@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_topfir_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_topfir" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="11.200001 us"></ZoomEndTime>
+      <Cursor1Time time="11.200000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="307"></NameColumnWidth>
+      <ValueColumnWidth column_width="105"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="9" />
+   <wvobject type="array" fp_name="/tb_topfir/o_data">
+      <obj_property name="ElementShortName">o_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">o_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_topfir/i_enable">
+      <obj_property name="ElementShortName">i_enable</obj_property>
+      <obj_property name="ObjectShortName">i_enable</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_topfir/i_reset">
+      <obj_property name="ElementShortName">i_reset</obj_property>
+      <obj_property name="ObjectShortName">i_reset</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_topfir/clock">
+      <obj_property name="ElementShortName">clock</obj_property>
+      <obj_property name="ObjectShortName">clock</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_topfir/u_topfirv2/u_firv2/coeff">
+      <obj_property name="ElementShortName">coeff[14:0][7:0]</obj_property>
+      <obj_property name="ObjectShortName">coeff[14:0][7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_topfir/NB_DATA">
+      <obj_property name="ElementShortName">NB_DATA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NB_DATA[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_topfir/NBF_DATA">
+      <obj_property name="ElementShortName">NBF_DATA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NBF_DATA[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_topfir/NB_COUNTER">
+      <obj_property name="ElementShortName">NB_COUNTER[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NB_COUNTER[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_topfir/NB_DATA_OUT">
+      <obj_property name="ElementShortName">NB_DATA_OUT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NB_DATA_OUT[31:0]</obj_property>
+   </wvobject>
+</wave_config>

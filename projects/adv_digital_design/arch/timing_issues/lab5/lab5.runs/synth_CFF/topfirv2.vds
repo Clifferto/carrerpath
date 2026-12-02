@@ -1,0 +1,271 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Dec  1 22:25:01 2026
+# Process ID         : 55626
+# Current directory  : /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/lab5/lab5.runs/synth_CFF
+# Command line       : vivado -log topfirv2.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source topfirv2.tcl
+# Log file           : /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/lab5/lab5.runs/synth_CFF/topfirv2.vds
+# Journal file       : /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/lab5/lab5.runs/synth_CFF/vivado.jou
+# Running On         : fedora
+# Platform           : Fedora
+# Operating System   : Fedora release 44 (Forty Four)
+# Processor Detail   : Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz
+# CPU Frequency      : 2800.049 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 8195 MB
+# Swap memory        : 20543 MB
+# Total Virtual      : 28739 MB
+# Available Virtual  : 20666 MB
+#-----------------------------------------------------------
+source topfirv2.tcl -notrace
+create_project: Time (s): cpu = 00:00:22 ; elapsed = 00:00:06 . Memory (MB): peak = 1828.551 ; gain = 64.051 ; free physical = 203 ; free virtual = 19384
+Command: synth_design -top topfirv2 -part xc7a35ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 55746
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2422.074 ; gain = 482.156 ; free physical = 190 ; free virtual = 18679
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'topfirv2' [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/topfirv2.v:2]
+INFO: [Synth 8-6157] synthesizing module 'signal_generator' [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/signal_generator.v:1]
+INFO: [Synth 8-3876] $readmem data file '/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/mem.hex' is read successfully [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/signal_generator.v:26]
+INFO: [Synth 8-6155] done synthesizing module 'signal_generator' (0#1) [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/signal_generator.v:1]
+INFO: [Synth 8-6157] synthesizing module 'firv2' [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'firv2' (0#1) [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'topfirv2' (0#1) [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/topfirv2.v:2]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[13] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[12] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[11] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[10] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[9] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[8] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[7] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[6] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[5] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[4] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[3] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[2] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[1] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[0] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:55]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2510.012 ; gain = 570.094 ; free physical = 120 ; free virtual = 18545
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2524.855 ; gain = 584.938 ; free physical = 122 ; free virtual = 18547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2524.855 ; gain = 584.938 ; free physical = 122 ; free virtual = 18547
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2524.855 ; gain = 0.000 ; free physical = 122 ; free virtual = 18547
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/Arty_Master_tx.xdc]
+Finished Parsing XDC File [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/Arty_Master_tx.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/Arty_Master_tx.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/topfirv2_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/topfirv2_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2632.594 ; gain = 0.000 ; free physical = 124 ; free virtual = 18578
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2632.629 ; gain = 0.000 ; free physical = 145 ; free virtual = 18580
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2632.629 ; gain = 692.711 ; free physical = 138 ; free virtual = 18574
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2640.598 ; gain = 700.680 ; free physical = 136 ; free virtual = 18574
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2640.598 ; gain = 700.680 ; free physical = 135 ; free virtual = 18576
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2640.598 ; gain = 700.680 ; free physical = 125 ; free virtual = 18575
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 2     
++---Registers : 
+	              120 Bit    Registers := 1     
+	               10 Bit    Registers := 2     
+	                8 Bit    Registers := 17    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3936] Found unconnected internal register 'u_firv2/shift_data_reg' and it is trimmed from '120' to '112' bits. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:79]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2640.598 ; gain = 700.680 ; free physical = 164 ; free virtual = 18536
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++-----------------+--------------------+---------------+----------------+
+|Module Name      | RTL Object         | Depth x Width | Implemented As | 
++-----------------+--------------------+---------------+----------------+
+|signal_generator | data               | 1024x8        | LUT            | 
+|topfirv2         | u_firv2/data_r_reg | 1024x8        | Block RAM      | 
++-----------------+--------------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2701.598 ; gain = 761.680 ; free physical = 125 ; free virtual = 18457
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:35 ; elapsed = 00:00:36 . Memory (MB): peak = 2762.652 ; gain = 822.734 ; free physical = 148 ; free virtual = 18339
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:35 ; elapsed = 00:00:37 . Memory (MB): peak = 2762.652 ; gain = 822.734 ; free physical = 150 ; free virtual = 18341
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:41 ; elapsed = 00:00:43 . Memory (MB): peak = 2910.465 ; gain = 970.547 ; free physical = 140 ; free virtual = 18200
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:41 ; elapsed = 00:00:43 . Memory (MB): peak = 2910.465 ; gain = 970.547 ; free physical = 140 ; free virtual = 18200
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2910.465 ; gain = 970.547 ; free physical = 140 ; free virtual = 18200
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2910.465 ; gain = 970.547 ; free physical = 140 ; free virtual = 18200
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2913.434 ; gain = 973.516 ; free physical = 140 ; free virtual = 18200
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2913.434 ; gain = 973.516 ; free physical = 140 ; free virtual = 18200
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |   250|
+|3     |LUT1     |    31|
+|4     |LUT2     |   536|
+|5     |LUT3     |   406|
+|6     |LUT4     |   288|
+|7     |LUT5     |    17|
+|8     |LUT6     |     4|
+|9     |RAMB18E1 |     1|
+|10    |FDCE     |    10|
+|11    |FDRE     |   119|
+|12    |FDSE     |     1|
+|13    |IBUF     |     3|
+|14    |OBUF     |     8|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2913.434 ; gain = 973.516 ; free physical = 139 ; free virtual = 18200
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:40 ; elapsed = 00:00:41 . Memory (MB): peak = 2913.434 ; gain = 865.742 ; free physical = 138 ; free virtual = 18200
+Synthesis Optimization Complete : Time (s): cpu = 00:00:42 ; elapsed = 00:00:43 . Memory (MB): peak = 2913.441 ; gain = 973.516 ; free physical = 133 ; free virtual = 18201
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2913.441 ; gain = 0.000 ; free physical = 174 ; free virtual = 18219
+INFO: [Netlist 29-17] Analyzing 251 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'topfirv2' is not ideal for floorplanning, since the cellview 'firv2' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2937.445 ; gain = 0.000 ; free physical = 230 ; free virtual = 18372
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: d83ac6d9
+INFO: [Common 17-83] Releasing license: Synthesis
+22 Infos, 16 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:53 ; elapsed = 00:00:51 . Memory (MB): peak = 2937.480 ; gain = 1108.930 ; free physical = 209 ; free virtual = 18380
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1953.642; main = 1731.514; forked = 283.339
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4468.344; main = 2937.449; forked = 1646.688
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2961.457 ; gain = 0.000 ; free physical = 200 ; free virtual = 18380
+INFO: [Common 17-1381] The checkpoint '/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/lab5/lab5.runs/synth_CFF/topfirv2.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file topfirv2_utilization_synth.rpt -pb topfirv2_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 22:26:03 2026...

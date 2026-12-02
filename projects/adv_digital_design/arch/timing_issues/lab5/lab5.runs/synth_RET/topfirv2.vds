@@ -1,0 +1,809 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Dec  1 22:15:47 2026
+# Process ID         : 50319
+# Current directory  : /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/lab5/lab5.runs/synth_RET
+# Command line       : vivado -log topfirv2.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source topfirv2.tcl
+# Log file           : /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/lab5/lab5.runs/synth_RET/topfirv2.vds
+# Journal file       : /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/lab5/lab5.runs/synth_RET/vivado.jou
+# Running On         : fedora
+# Platform           : Fedora
+# Operating System   : Fedora release 44 (Forty Four)
+# Processor Detail   : Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz
+# CPU Frequency      : 2800.021 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 8195 MB
+# Swap memory        : 20543 MB
+# Total Virtual      : 28739 MB
+# Available Virtual  : 21041 MB
+#-----------------------------------------------------------
+source topfirv2.tcl -notrace
+create_project: Time (s): cpu = 00:00:22 ; elapsed = 00:00:07 . Memory (MB): peak = 1830.938 ; gain = 64.051 ; free physical = 218 ; free virtual = 19628
+Command: read_checkpoint -auto_incremental -incremental /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/lab5/lab5.srcs/utils_1/imports/synth_RET/topfirv2.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/lab5/lab5.srcs/utils_1/imports/synth_RET/topfirv2.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top topfirv2 -part xc7a35ticsg324-1L -global_retiming on
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 50523
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2426.180 ; gain = 483.875 ; free physical = 139 ; free virtual = 18874
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'topfirv2' [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/topfirv2.v:2]
+INFO: [Synth 8-6157] synthesizing module 'signal_generator' [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/signal_generator.v:1]
+INFO: [Synth 8-3876] $readmem data file '/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/mem.hex' is read successfully [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/signal_generator.v:26]
+INFO: [Synth 8-6155] done synthesizing module 'signal_generator' (0#1) [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/signal_generator.v:1]
+INFO: [Synth 8-6157] synthesizing module 'firv2' [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'firv2' (0#1) [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'topfirv2' (0#1) [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/topfirv2.v:2]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[13] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:91]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[6] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:91]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[5] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:91]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[4] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:91]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[3] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:91]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[2] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:91]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[1] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:91]
+WARNING: [Synth 8-6014] Unused sequential element coeff_reg[0] was removed.  [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:91]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2513.117 ; gain = 570.812 ; free physical = 130 ; free virtual = 18748
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2530.930 ; gain = 588.625 ; free physical = 127 ; free virtual = 18745
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2530.930 ; gain = 588.625 ; free physical = 127 ; free virtual = 18745
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2530.930 ; gain = 0.000 ; free physical = 127 ; free virtual = 18745
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/Arty_Master_tx.xdc]
+Finished Parsing XDC File [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/Arty_Master_tx.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/Arty_Master_tx.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/topfirv2_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/topfirv2_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2648.668 ; gain = 0.000 ; free physical = 156 ; free virtual = 18732
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2648.703 ; gain = 0.000 ; free physical = 155 ; free virtual = 18732
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2648.703 ; gain = 706.398 ; free physical = 136 ; free virtual = 18728
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2656.672 ; gain = 714.367 ; free physical = 136 ; free virtual = 18728
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2656.672 ; gain = 714.367 ; free physical = 132 ; free virtual = 18728
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2656.672 ; gain = 714.367 ; free physical = 136 ; free virtual = 18736
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 2     
++---Registers : 
+	              120 Bit    Registers := 1     
+	               10 Bit    Registers := 2     
+	                8 Bit    Registers := 17    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3936] Found unconnected internal register 'u_firv2/shift_data_reg' and it is trimmed from '120' to '112' bits. [/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/unit05p_firv2/firv2.v:79]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2656.672 ; gain = 714.367 ; free physical = 149 ; free virtual = 18728
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++-----------------+--------------------+---------------+----------------+
+|Module Name      | RTL Object         | Depth x Width | Implemented As | 
++-----------------+--------------------+---------------+----------------+
+|signal_generator | data               | 1024x8        | LUT            | 
+|topfirv2         | u_firv2/data_r_reg | 1024x8        | Block RAM      | 
++-----------------+--------------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 2694.672 ; gain = 752.367 ; free physical = 132 ; free virtual = 18624
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 2724.719 ; gain = 782.414 ; free physical = 163 ; free virtual = 18583
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111107]__18 along load instance u_firv2/o_data0__293_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111107]__18 along load instance i_175
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__18 along load instance u_firv2/o_data0__293_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__18 along load instance i_174
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111109]__18 along load instance u_firv2/o_data0__293_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111109]__18 along load instance i_173
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__2 along load instance i_176
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__7 along load instance i_175
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__8 along load instance i_176
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__13 along load instance i_173
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__14 along load instance i_174
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111111]__18 along load instance u_firv2/o_data0__293_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111111]__18 along load instance i_171
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__18 along load instance i_172
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__11 along load instance i_171
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__12 along load instance i_172
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__14_fret__9 along load instance i_131
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__14_fret__9 along load instance u_firv2/o_data0__129_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__14_fret__8 along load instance i_130
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__14_fret__8 along load instance u_firv2/o_data0__129_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__14_fret__7 along load instance i_129
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__14_fret__7 along load instance u_firv2/o_data0__129_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__14_fret__6 along load instance i_132
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__14_fret__2 along load instance i_132
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__22 along load instance i_116
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__21 along load instance i_116
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__20 along load instance i_117
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__19 along load instance i_117
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__3 along load instance i_189
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__3 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__4 along load instance i_190
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__4 along load instance u_firv2/o_data0__339_carry__1
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__9 along load instance i_187
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__10 along load instance i_188
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__10 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__9 along load instance i_122
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__10 along load instance i_122
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__11 along load instance i_121
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__12 along load instance i_121
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__13 along load instance i_120
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__14 along load instance i_120
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__15 along load instance i_119
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__16 along load instance i_119
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__17 along load instance i_118
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__18 along load instance i_118
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__33 along load instance u_firv2/o_data0__87_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__34 along load instance u_firv2/o_data0__87_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__35 along load instance u_firv2/o_data0__87_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__12_fret_bret__36 along load instance u_firv2/o_data0__87_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__7 along load instance i_189
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__8 along load instance i_190
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__13 along load instance i_187
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__14 along load instance i_188
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111109]__20 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111111]__20 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111111]__20 along load instance i_182
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__20 along load instance i_183
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__20_fret__4 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__16 along load instance i_182
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__17 along load instance i_183
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__18 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__18 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__7 along load instance i_185
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__7 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__8 along load instance i_186
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__8 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__11 along load instance i_185
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__12 along load instance i_186
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__18_fret__9 along load instance i_159
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__18_fret__9 along load instance u_firv2/o_data0__235_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__18_fret__8 along load instance i_158
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__18_fret__8 along load instance u_firv2/o_data0__235_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__18_fret__7 along load instance i_157
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__18_fret__7 along load instance u_firv2/o_data0__235_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__18_fret__6 along load instance i_160
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__18_fret__2 along load instance i_160
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__30 along load instance i_116
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__29 along load instance i_131
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__28 along load instance i_130
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__27 along load instance i_129
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__26 along load instance i_120
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__25 along load instance i_119
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__24 along load instance i_118
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__23 along load instance i_117
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__22 along load instance i_124
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__21 along load instance i_123
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__20 along load instance i_122
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__19 along load instance i_121
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__18 along load instance i_304
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__18 along load instance u_firv2/o_data0__87_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__18 along load instance i_127
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__17 along load instance i_303
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__17 along load instance i_304
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__17 along load instance u_firv2/o_data0__87_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__16 along load instance i_126
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__15 along load instance i_125
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__8_fret_fret__14 along load instance i_127
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__1 along load instance i_195
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__1 along load instance u_firv2/o_data0__339_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__2 along load instance i_322
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__2 along load instance u_firv2/o_data0__339_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret along load instance i_323
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__0 along load instance i_324
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__1 along load instance i_325
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__2 along load instance i_326
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__5 along load instance i_195
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__6 along load instance i_323
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__6 along load instance i_322
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__6 along load instance u_firv2/o_data0__339_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret along load instance i_193
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret along load instance u_firv2/o_data0__339_carry__1
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__0 along load instance i_194
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__5 along load instance i_191
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__6 along load instance i_192
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__6 along load instance u_firv2/o_data0__339_carry__1
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__3 along load instance i_193
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__4 along load instance i_194
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__9 along load instance i_191
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__10 along load instance i_192
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__3 along load instance i_189
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__3 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__4 along load instance i_190
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__4 along load instance u_firv2/o_data0__339_carry__1
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__9 along load instance i_187
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__10 along load instance i_188
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__10 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__7 along load instance i_189
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__8 along load instance i_190
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__13 along load instance i_187
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__14 along load instance i_188
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111109]__20 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111111]__20 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111111]__20 along load instance i_182
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__20 along load instance i_183
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__20_fret__4 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__16 along load instance i_182
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__17 along load instance i_183
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__18 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__18 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__7 along load instance i_185
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__7 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__8 along load instance i_186
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__8 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__11 along load instance i_185
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__12 along load instance i_186
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__1 along load instance i_195
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__1 along load instance u_firv2/o_data0__339_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__2 along load instance i_322
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__2 along load instance u_firv2/o_data0__339_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret along load instance i_323
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__0 along load instance i_324
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__1 along load instance i_325
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__2 along load instance i_326
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__5 along load instance i_195
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__6 along load instance i_323
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__6 along load instance i_322
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__6 along load instance u_firv2/o_data0__339_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret along load instance i_193
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret along load instance u_firv2/o_data0__339_carry__1
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__0 along load instance i_194
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__5 along load instance i_191
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__6 along load instance i_192
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__6 along load instance u_firv2/o_data0__339_carry__1
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__3 along load instance i_193
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__4 along load instance i_194
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__9 along load instance i_191
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__10 along load instance i_192
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__3 along load instance i_189
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__3 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__4 along load instance i_190
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__4 along load instance u_firv2/o_data0__339_carry__1
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__9 along load instance i_187
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__10 along load instance i_188
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__10 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__7 along load instance i_189
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__8 along load instance i_190
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__13 along load instance i_187
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__14 along load instance i_188
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111109]__20 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111111]__20 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111111]__20 along load instance i_182
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__20 along load instance i_183
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__20_fret__4 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__16 along load instance i_182
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__17 along load instance i_183
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__18 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__18 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__7 along load instance i_185
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__7 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__8 along load instance i_186
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__8 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__11 along load instance i_185
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__12 along load instance i_186
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__1 along load instance i_195
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__1 along load instance u_firv2/o_data0__339_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__2 along load instance i_322
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__2 along load instance u_firv2/o_data0__339_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret along load instance i_323
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__0 along load instance i_324
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__1 along load instance i_325
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__2 along load instance i_326
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__5 along load instance i_195
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__6 along load instance i_323
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__6 along load instance i_322
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__6 along load instance u_firv2/o_data0__339_carry__2
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret along load instance i_193
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret along load instance u_firv2/o_data0__339_carry__1
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__0 along load instance i_194
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__5 along load instance i_191
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__6 along load instance i_192
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__6 along load instance u_firv2/o_data0__339_carry__1
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__3 along load instance i_193
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__4 along load instance i_194
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__9 along load instance i_191
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__10 along load instance i_192
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__3 along load instance i_189
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__3 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__4 along load instance i_190
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__4 along load instance u_firv2/o_data0__339_carry__1
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__9 along load instance i_187
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__10 along load instance i_188
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__10 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__7 along load instance i_189
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__8 along load instance i_190
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__13 along load instance i_187
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__14 along load instance i_188
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111109]__20 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111111]__20 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111111]__20 along load instance i_182
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111110]__20 along load instance i_183
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111108]__20_fret__4 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__16 along load instance i_182
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__17 along load instance i_183
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__18 along load instance i_184
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__16_fret_fret__18 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__7 along load instance i_185
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__7 along load instance u_firv2/o_data0__339_carry
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__8 along load instance i_186
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111104]__20_fret__8 along load instance u_firv2/o_data0__339_carry__0
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__11 along load instance i_185
+RETIMING: forward move fails for register u_firv2/o_data0[-1111111106]__18_fret__0_fret__12 along load instance i_186
+INFO: [Synth 8-5816] Retiming module `topfirv2`
+	Numbers of forward move = 45, and backward move = 2
+
+	Retimed registers names:
+		u_firv2/o_data0[-1111111104]__20_fret
+		u_firv2/o_data0[-1111111104]__20_fret__0
+		u_firv2/o_data0[-1111111104]__20_fret__1
+		u_firv2/o_data0[-1111111104]__20_fret__10
+		u_firv2/o_data0[-1111111104]__20_fret__2
+		u_firv2/o_data0[-1111111104]__20_fret__3
+		u_firv2/o_data0[-1111111104]__20_fret__4
+		u_firv2/o_data0[-1111111104]__20_fret__5
+		u_firv2/o_data0[-1111111104]__20_fret__6
+		u_firv2/o_data0[-1111111104]__20_fret__7
+		u_firv2/o_data0[-1111111104]__20_fret__8
+		u_firv2/o_data0[-1111111104]__20_fret__9
+		u_firv2/o_data0[-1111111104]__22_fret__10
+		u_firv2/o_data0[-1111111104]__22_fret__11
+		u_firv2/o_data0[-1111111104]__22_fret__12
+		u_firv2/o_data0[-1111111104]__22_fret__13
+		u_firv2/o_data0[-1111111104]__22_fret__14
+		u_firv2/o_data0[-1111111104]__22_fret__2
+		u_firv2/o_data0[-1111111104]__22_fret__3
+		u_firv2/o_data0[-1111111104]__22_fret__4
+		u_firv2/o_data0[-1111111104]__22_fret__5
+		u_firv2/o_data0[-1111111104]__22_fret__6
+		u_firv2/o_data0[-1111111104]__22_fret__7
+		u_firv2/o_data0[-1111111104]__22_fret__8
+		u_firv2/o_data0[-1111111104]__22_fret__9
+		u_firv2/o_data0[-1111111104]__24_fret
+		u_firv2/o_data0[-1111111104]__24_fret__0
+		u_firv2/o_data0[-1111111104]__24_fret__1
+		u_firv2/o_data0[-1111111104]__24_fret__2
+		u_firv2/o_data0[-1111111104]__24_fret__3
+		u_firv2/o_data0[-1111111104]__24_fret__4
+		u_firv2/o_data0[-1111111104]__24_fret__5
+		u_firv2/o_data0[-1111111104]__24_fret__6
+		u_firv2/o_data0[-1111111104]__24_fret__7
+		u_firv2/o_data0[-1111111106]__10_fret__10
+		u_firv2/o_data0[-1111111106]__10_fret__2
+		u_firv2/o_data0[-1111111106]__10_fret__3
+		u_firv2/o_data0[-1111111106]__10_fret__4
+		u_firv2/o_data0[-1111111106]__10_fret__5
+		u_firv2/o_data0[-1111111106]__10_fret__6
+		u_firv2/o_data0[-1111111106]__10_fret__7
+		u_firv2/o_data0[-1111111106]__10_fret__8
+		u_firv2/o_data0[-1111111106]__10_fret__9
+		u_firv2/o_data0[-1111111106]__16_fret_fret__15
+		u_firv2/o_data0[-1111111106]__16_fret_fret__16
+		u_firv2/o_data0[-1111111106]__16_fret_fret__17
+		u_firv2/o_data0[-1111111106]__16_fret_fret__18
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__0
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__1
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__10
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__11
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__12
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__13
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__14
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__2
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__3
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__4
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__5
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__6
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__7
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__8
+		u_firv2/o_data0[-1111111106]__18_fret__0_fret__9
+		u_firv2/o_data0[-1111111106]__22_fret
+		u_firv2/o_data0[-1111111106]__22_fret__0
+		u_firv2/o_data0[-1111111106]__22_fret__1
+		u_firv2/o_data0[-1111111106]__22_fret__2
+		u_firv2/o_data0[-1111111106]__22_fret__3
+		u_firv2/o_data0[-1111111106]__24_fret
+		u_firv2/o_data0[-1111111106]__24_fret__0
+		u_firv2/o_data0[-1111111106]__24_fret__1
+		u_firv2/o_data0[-1111111106]__24_fret__2
+		u_firv2/o_data0[-1111111106]__24_fret__3
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__0
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__1
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__10
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__11
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__12
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__13
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__14
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__15
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__16
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__17
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__18
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__2
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__3
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__4
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__5
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__6
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__7
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__8
+		u_firv2/o_data0[-1111111108]__12_fret_bret__40_fret__13_fret__9
+		u_firv2/o_data0[-1111111108]__16_fret
+		u_firv2/o_data0[-1111111108]__16_fret__0
+		u_firv2/o_data0[-1111111108]__16_fret__1
+		u_firv2/o_data0[-1111111108]__16_fret__2
+		u_firv2/o_data0[-1111111108]__16_fret__3
+		u_firv2/o_data0[-1111111108]__16_fret__4
+		u_firv2/o_data0[-1111111108]__16_fret__5
+		u_firv2/o_data0[-1111111108]__16_fret__6
+		u_firv2/o_data0[-1111111108]__16_fret__7
+		u_firv2/o_data0[-1111111108]__16_fret__8
+		u_firv2/o_data0[-1111111108]__20_fret__4
+		u_firv2/o_data0[-1111111110]__18_fret__2
+		u_firv2/o_data0[-1111111110]__18_fret__6
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret__0
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret__1
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret__2
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret__3
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret__4
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret__5
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret__6
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret__7
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret__8
+		u_firv2/o_data0[-1111111110]__18_fret__6_fret__9
+		u_firv2/o_data0[-1111111110]__18_fret__7
+		u_firv2/o_data0[-1111111110]__18_fret__8
+		u_firv2/o_data0[-1111111110]__18_fret__9
+		u_firv2/o_data0[-1111111110]__8_fret__4
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__0
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__1
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__10
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__11
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__12
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__13
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__14
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__15
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__16
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__17
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__18
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__19
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__2
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__20
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__21
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__22
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__23
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__24
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__25
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__26
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__27
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__28
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__29
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__3
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__30
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__31
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__32
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__33
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__34
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__35
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__36
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__37
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__38
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__39
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__4
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__40
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__41
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__42
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__43
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__44
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__45
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__46
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__47
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__5
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__6
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__7
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__8
+		u_firv2/o_data0[-1111111110]__8_fret_fret__14_bret__9
+ 
+
+INFO: [Synth 8-5816] Retiming module `topfirv2' done
+
+
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__6_fret_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__10_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111108]__14_fret_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__6_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__6_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__6_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret__2) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret__3) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret__4) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret__5) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret__6) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret__7) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__6_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__6_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__6_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__6_fret__2) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__6_fret__3) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__6_fret__4) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__6_fret__5) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__6_fret__6) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__6_fret__7) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__6_fret_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__6_fret_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__6_fret_fret__2) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__6_fret_fret__3) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__6_fret_fret__4) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret_fret__2) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__4_fret_fret__3) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__8_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__8_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__8_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__8_fret__2) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__8_fret__3) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__8_fret__4) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__8_fret__5) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__8_fret__6) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111105]__8_fret__7) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__2) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__3) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__4) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__5) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__6) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__7) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__8) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__9) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__8_fret__10) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__2) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__3) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__4) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__5) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__6) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__7) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__8) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__9) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__10) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__11) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__12) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__6_fret__13) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__2) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__3) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__4) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__5) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__6) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__7) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__8) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__9) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__10) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__11) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__12) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111106]__8_fret__13) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__10_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__10_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__10_fret__2) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__10_fret__3) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__10_fret__4) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__10_fret__5) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111104]__10_fret__6) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111110]__12_fret) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111110]__12_fret__0) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111110]__12_fret__1) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111110]__12_fret__2) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111110]__12_fret__3) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111110]__12_fret__4) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111110]__12_fret__5) is unused and will be removed from module topfirv2.
+WARNING: [Synth 8-3332] Sequential element (u_firv2/o_data0[-1111111110]__12_fret__6) is unused and will be removed from module topfirv2.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2724.719 ; gain = 782.414 ; free physical = 154 ; free virtual = 18576
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 2892.531 ; gain = 950.227 ; free physical = 119 ; free virtual = 18378
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 2892.531 ; gain = 950.227 ; free physical = 119 ; free virtual = 18378
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2892.531 ; gain = 950.227 ; free physical = 119 ; free virtual = 18378
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2892.531 ; gain = 950.227 ; free physical = 119 ; free virtual = 18378
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2895.500 ; gain = 953.195 ; free physical = 119 ; free virtual = 18378
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2895.500 ; gain = 953.195 ; free physical = 119 ; free virtual = 18378
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Retiming Report:
++--------------------+-----+
+|Retiming summary:   |     | 
++--------------------+-----+
+|Forward Retiming    | 45  | 
+|Backward Retiming   | 2   | 
+|New registers added | 170 | 
+|Registers deleted   | 32  | 
++--------------------+-----+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |    97|
+|3     |LUT1     |    32|
+|4     |LUT2     |   263|
+|5     |LUT3     |    21|
+|6     |LUT4     |    38|
+|7     |LUT5     |     2|
+|8     |LUT6     |     3|
+|9     |RAMB18E1 |     1|
+|10    |FDCE     |    10|
+|11    |FDRE     |   222|
+|12    |FDSE     |     1|
+|13    |IBUF     |     3|
+|14    |OBUF     |     8|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2895.500 ; gain = 953.195 ; free physical = 119 ; free virtual = 18378
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 417 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:41 ; elapsed = 00:00:42 . Memory (MB): peak = 2895.500 ; gain = 835.422 ; free physical = 119 ; free virtual = 18377
+Synthesis Optimization Complete : Time (s): cpu = 00:00:43 ; elapsed = 00:00:44 . Memory (MB): peak = 2895.508 ; gain = 953.195 ; free physical = 119 ; free virtual = 18377
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2895.508 ; gain = 0.000 ; free physical = 140 ; free virtual = 18400
+INFO: [Netlist 29-17] Analyzing 98 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2919.512 ; gain = 0.000 ; free physical = 344 ; free virtual = 18519
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 553dda12
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 109 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:55 ; elapsed = 00:00:52 . Memory (MB): peak = 2919.547 ; gain = 1088.609 ; free physical = 342 ; free virtual = 18517
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1935.335; main = 1813.599; forked = 283.264
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4423.406; main = 2919.516; forked = 1646.684
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2943.523 ; gain = 0.000 ; free physical = 342 ; free virtual = 18517
+INFO: [Common 17-1381] The checkpoint '/home/clifferto/Documents/carrerpath/projects/adv_digital_design/arch/timing_issues/lab5/lab5.runs/synth_RET/topfirv2.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file topfirv2_utilization_synth.rpt -pb topfirv2_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 22:16:51 2026...
